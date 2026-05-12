@@ -11,12 +11,12 @@ build: build-main build-supp
 # Build main manuscript only
 [group('build')]
 build-main:
-    latexmk -r assets/latexmkrc --xelatex main-manuscript
+    latexmk -r latexmkrc --xelatex main-manuscript
 
 # Build supplementary materials only
 [group('build')]
 build-supp:
-    latexmk -r assets/latexmkrc --xelatex supplementary-materials
+    latexmk -r latexmkrc --xelatex supplementary-materials
 
 # ==== Development ====
 
