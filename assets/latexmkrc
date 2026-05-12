@@ -1,4 +1,3 @@
-# latexmk configuration for the manuscript template.
-# The justfile invokes latexmk separately for each document, so no
-# global overrides are needed here. Add project-specific settings below
-# if you need them (custom output dir, additional dependencies, etc.).
+# LaTeX build configuration
+# Build both main manuscript and supplementary materials
+$xelatex="xelatex %O main-manuscript;xelatex %O supplementary-materials";
