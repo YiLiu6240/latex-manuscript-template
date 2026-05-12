@@ -1,0 +1,4 @@
+# latexmk configuration for the manuscript template.
+# The justfile invokes latexmk separately for each document, so no
+# global overrides are needed here. Add project-specific settings below
+# if you need them (custom output dir, additional dependencies, etc.).
